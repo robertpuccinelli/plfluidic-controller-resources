@@ -1,0 +1,38 @@
+name: Package Full System for Zenodo
+
+on:
+  release:
+    types: [published]
+
+jobs:
+  build-release-zip:
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+
+    steps:
+      - name: Checkout repository recursively
+        uses: actions/checkout@v4
+        with:
+          submodules: recursive
+          fetch-depth: 0
+
+      - name: Create complete ZIP archive
+        run: |
+          # Define zip archive name using repository name and git tag
+          REPO_NAME=$(basename ${{ github.repository }})
+          TAG_NAME=${{ github.ref_name }}
+          ZIP_NAME="${REPO_NAME}-${TAG_NAME}-complete.zip"
+          
+          # Compress repository contents, excluding hidden git directories
+          zip -r "$ZIP_NAME" . -x "*.git*" "*.github*"
+
+          # Store filename for subsequent step
+          echo "ZIP_NAME=$ZIP_NAME" >> $GITHUB_ENV
+
+      - name: Upload ZIP asset to GitHub Release
+        uses: softprops/action-gh-release@v2
+        with:
+          files: ${{ env.ZIP_NAME }}
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
