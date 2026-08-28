@@ -1,0 +1,69 @@
+Item No. (BOLD is a module),,,Name,Quantity,Unit,Vendor,Part number,Part Type,Link,Unit Price,Extended Price
+1,,,Common Components,,,,,,,,
+,1.1,,"EVA Tubing, Firm",1,25 ft,McMaster-Carr,5154K15,OTS (Off-the-shelf),https://www.mcmaster.com/5154K15,12.75,12.75
+,1.2,,"PVC Tubing, Flexible",1,50 ft,McMaster-Carr,5233K52,OTS,https://www.mcmaster.com/5233K52,12,12
+,1.3,,Tygon Microbore Tubing,1,500 ft,Fisher Scientific,502365803,OTS,https://www.fishersci.com/shop/products/tyg-tub-020-id-500ft-150mpk/502365803,268.93,268.93
+,1.4,,Straight barbed tube fitting,3,10 Pack,McMaster-Carr,5463K38,OTS,https://www.mcmaster.com/5463K38,8.03,24.09
+,1.5,,T barbed tube fitting,1,10 Pack,McMaster-Carr,5463K45,OTS,https://www.mcmaster.com/catalog/5463K45,12.15,12.15
+,1.6,,"Straight tube fitting, 10-32",1,10 Pack,McMaster-Carr,5463K53,OTS,https://www.mcmaster.com/5463K53,6.62,6.62
+,1.7,,"Straight tube fitting, 1/8 NPT",3,Each,McMaster-Carr,5463K119,OTS,https://www.mcmaster.com/5463K119,4.6,13.8
+,1.8,,"Elbow tubing fitting, 1/4 NPT",1,10 Pack,McMaster-Carr,5463K133,OTS,https://www.mcmaster.com/5463K133,11.71,11.71
+,1.9,,"Plug, 1/4 NPT",2,Each,McMaster-Carr,3867T363,OTS,https://www.mcmaster.com/3867T363,5.59,11.18
+,1.10,,"Regulator, 0-30 PSI",3,Each,McMaster-Carr,41795K4,OTS,https://www.mcmaster.com/41795K4,42.06,126.18
+,1.11,,"Pressure Gauge, 0-30 PSI",3,Each,McMaster-Carr,3846K4,OTS,https://www.mcmaster.com/3846K4,18.79,56.37
+,1.12,,"Stainless steel pins, 23G",100,Each,New England Small Tube Corporation,NE-1300-05,OTS,https://nesmalltube.com/,0.4,40
+,,,,,,,,,,,
+2,,,Air Input,,,,,,,,
+,2.1,,Polyurethane tubing,1,25 ft,McMaster-Carr,5648K31,OTS,https://www.mcmaster.com/5648K31,21.5,21.5
+,2.2,,Push to connect to 1/8 NPT,2,Each,McMaster-Carr,5779K108,OTS,https://www.mcmaster.com/5779K108/,4.95,9.9
+,2.3,,Regulator + Filter,1,Each,McMaster-Carr,9891K41,OTS,https://www.mcmaster.com/9891K41,100.13,100.13
+,2.4,,Push to connect to 1/4 NPT,1,Each,McMaster-Carr,5779K108,OTS,https://www.mcmaster.com/5779K108,4.95,4.95
+,2.5,,"Manifold, 3 port, 1/4 NPT to 1/8 NPT",1,Each,McMaster-Carr,5975K34,OTS,https://www.mcmaster.com/5975K34,26.05,26.05
+,,,,,,,,,,,
+3,,,Reagent Output,,,,,,,,
+,3.1,,"Toggle Switch, 2-way",8,Each,McMaster-Carr,6791T22,OTS,https://www.mcmaster.com/6791T22,33.28,266.24
+,3.2,,"Manifold, 8 port, 1/4 NPT to 1/8 NPT",1,Each,McMaster-Carr,5469K171,OTS,https://www.mcmaster.com/5469K171,26.84,26.84
+,,,,,,,,,,,
+4,,,Solenoid Output,,,,,,,,
+,4.1,,"Solenoid valve, 2/3 way",24,Each,OC Pneumatics,S070B-6CC,OTS,https://ocpneumatics.com/smc-s070b-6cc-valve-base-mount-w-screws-s070-solenoid-valve-3-port/,35,840
+,4.2,,Solenoid manifold,3,Each,OC Pneumatics,SS073B01-08C,OTS,https://ocpneumatics.com/smc-ss073b01-08c-manifold-base-mount-bar-s070-solenoid-valve-3-port/,18.4,55.2
+,4.3,,"Straight tube fitting, M3",1,25 Pack,Pneumadyne,EB30-M3,OTS,https://www.pneumadyne.com/m3-threads-straight-connector-fittings-p-2411.html,61.59,61.59
+,4.4,,"Straight tube fitting, M5",1,10 Pack,McMaster-Carr,2974K934,OTS,https://www.mcmaster.com/2974K934/,6.43,6.43
+,,,,,,,,,,,
+5,,,Enclosure,,,,,,,,
+,5.0,,PLA Filament,1,1 kg,Amazon,PA02096,OTS,https://www.amazon.com/Polymaker-Filament-1-75mm-Natural-Rigidity/dp/B0CFQWM9T1,19.99,19.99
+,5.1,,Enclosure - Body,1,,,,3D Printed,,,0
+,5.2,,Enclosure - Rear Panel,1,,,,3D Printed,,,0
+,5.3,,"Push to connect to 1/4 NPT, panel mount",33,Each,McMaster-Carr,7880T343,OTS,https://www.mcmaster.com/7880T343,3.87,127.71
+,5.4,,NPT to Luer Lock,4,10 Pack,McMaster-Carr,51525K433,OTS,https://www.mcmaster.com/51525K433,13.29,53.16
+,5.5,,"Needle, 1/2"" 23G",1,50 Pack,McMaster-Carr,75165A684,OTS,https://www.mcmaster.com/75165A684/,12.49,12.49
+,5.6,,"Heat-set Inserts, 4-40",1,25 Pack,McMaster-Carr,94459A412,OTS,https://www.mcmaster.com/94459A412/,5.62,5.62
+,5.7,,"Socket head screws, 4-40",1,100 Pack,McMaster-Carr,91251A113,OTS,https://www.mcmaster.com/91251A113/,12.19,12.19
+,,,,,,,,,,Mechanical subtotal,2245.77
+,,,,,,,,,,,
+6,,,Electronics,,,,,,,,
+,,,Bare PCB,1,3 Pack,OSH Park,PLRD1,Custom Order,https://oshpark.com/shared_projects/lCVXrl6i,26.9,26.9
+,,,DC Power Supply,1,Each,Digikey,16-00217,OTS,https://www.digikey.com/en/products/detail/tensility-international-corp/16-00217/13235954,11.58,11.58
+,,,USB Cable,1,Each,Digikey,4473,OTS,https://www.digikey.com/en/products/detail/adafruit-industries-llc/4473/11587356,3.95,3.95
+,,,Raspberry Pi 4 Kit,1,Each,Newark,80AH9362,OTS,https://www.newark.com/multicomp-pro/rpi4-starter-kit-black/starter-kit-raspberry-pi-4gb-model/dp/80AH9362,105,105
+,,Capacitor,4.7uF 35V,1,Each,Digikey,T491B475K035ATAUTO,OTS,https://www.digikey.com/en/products/detail/kemet/T491B475K035ATAUTO/8616744?s=N4IgTCBcDaICoBYCcBGAQgg7AVgNIAYBmbAQThIFU4B5EAXQF8g,0.659,0.66
+,,Capacitor,100nF,13,Each,Digikey,CL05B104KB5NNNC,OTS,https://www.digikey.com/en/products/detail/samsung-electro-mechanics/CL05B104KB5NNNC/11696318?s=N4IgTCBcDaIMIBkAMBWAQgRiQFgNJpQDli4QBdAXyA,0.023,0.3
+,,Capacitor,4.7uF,1,Each,Digikey,GRM155C61E475ME15D,OTS,https://www.digikey.com/en/products/detail/murata-electronics/GRM155C61E475ME15D/16821133?s=N4IgTCBcDaIOICUCyBGArGgwgNhQUQBYB2NJPdAERAF0BfIA,0.61,0.61
+,,Capacitor,22uF,2,Each,Digikey,C2012X5R1V226M125AC,OTS,https://www.digikey.com/en/products/detail/tdk/C2012X5R1V226M125AC/3951664?s=N4IgTCBcDaIMJgAwEYwA0CsAlZA1MYAbALKoYCCcIAugL5A,0.55,1.1
+,,LED,SML-P11UTT86R,4,Each,Digikey,SML-P11UTT86R,OTS,https://www.digikey.com/en/products/detail/rohm-semiconductor/SML-P11UTT86R/4862230?s=N4IgTCBcDaIMoFkAyBaACgRgwVQCq4A4A2AJRAF0BfIA,0.2076,0.83
+,,Diode,MBR0580,24,Each,Digikey,MBR0580,OTS,https://www.digikey.com/en/products/detail/shenzhen-slkormicro-semicon-co-ltd/MBR0580/25880284,0.059,1.42
+,,Connector - DC Jack,PJ-082BH,1,Each,Digikey,PJ-082BH,OTS,https://www.digikey.com/en/products/detail/same-sky-formerly-cui-devices/PJ-082BH/3477156?s=N4IgTCBcDaIAoCkC0AGAHGAQgCRAXQF8g,1.86,1.86
+,,Connector - USB,UJ20-C-H-G-SMT-5-P16,1,Each,Digikey,UJ20-C-H-G-SMT-5-P16-TR,OTS,https://www.digikey.com/en/products/detail/same-sky-formerly-cui-devices/UJ20-C-H-G-SMT-5-P16-TR/24818593?s=N4IgTCBcDaIKoCkwAYC0BhVAJVBxVAygLIAqqArKgAoCMAbKiQEogC6AvkA,0.5116,0.51
+,,Connector - Wire,16p Spring Clamp,3,Each,Digikey,1989887,OTS,https://www.digikey.com/en/products/detail/phoenix-contact/1989887/3605147?s=N4IgTCBcDaIIwE4AcykHYQF0C%2BQ,2.5,7.5
+,,Inductor,600R/1A,1,Each,Digikey,MLG1005S18NJT000,OTS,https://www.digikey.com/en/products/detail/tdk/MLG1005S18NJT000/1132488?s=N4IgTCBcDaILIBkDiBGADGgrAZRQDgDkApAFQzRAF0BfIA,0.066,0.07
+,,Inductor,10uH,1,Each,Digikey,VLS201612HBX-100M-1,OTS,https://www.digikey.com/en/products/detail/tdk/VLS201612HBX-100M-1/5147047?s=N4IgTCBcDaIGoBkDKYAMBGAbOsAJAQgBoC06qqAsqSALoC%2BQA,0.24,0.24
+,,Resistor,12K,14,Each,Digikey,ERJ-PA2F1202X,OTS,https://www.digikey.com/en/products/detail/panasonic-industry/ERJ-PA2F1202X/9814915?s=N4IgTCBcDaIKICUBSBaACgQTAMQIxgAYwANEAXQF8g,0.049,0.69
+,,Resistor,5k1,2,Each,Digikey,ERJ-2GEJ512X,OTS,https://www.digikey.com/en/products/detail/panasonic-industry/ERJ-2GEJ512X/147044?s=N4IgTCBcDaIKICUBSBaMBxOSCsBGMAGiALoC%2BQA,0.0134,0.03
+,,Resistor,470R,8,Each,Digikey,ERJ-2GEJ471X,OTS,https://www.digikey.com/en/products/detail/panasonic-industry/ERJ-2GEJ471X/147016?s=N4IgTCBcDaIKICUBSBaMBxOSAsB2AjABogC6AvkA,0.0134,0.11
+,,Resistor,0R,1,Each,Digikey,CRCW06030000Z0EA,OTS,https://www.digikey.com/en/products/detail/vishay-dale/CRCW06030000Z0EA/1174156,0.012,0.01
+,,IC - Relay Driver,DRV81008Q,3,Each,Digikey,DRV81008QPWPRQ1,OTS,https://www.digikey.com/en/products/detail/texas-instruments/DRV81008QPWPRQ1/25891585?s=N4IgTCBcDaICICUBqAOAjABgygigBQHU8Ec0QBdAXyA,1.682,5.05
+,,IC - Power,TPS560430X3,1,Each,Digikey,TPS560430X3FDBVT,OTS,https://www.digikey.com/en/products/detail/texas-instruments/TPS560430X3FDBVT/9861429?s=N4IgTCBcDaICoAUDKBWAbABgCwGYMA0cAxAEQCEA1OEAXQF8g,1.78,1.78
+,,IC - USB Interface,FT4222HQ,1,Each,Digikey,FT4222HQ-D-T,OTS,https://www.digikey.com/en/products/detail/ftdi-future-technology-devices-international-ltd/FT4222HQ-D-T/8753390?s=N4IgTCBcDaIGIBUAsZUAkCKBaAIlhIAugL5A,3.178,3.18
+,,Oscillator,SG-210STF 12MHz,1,Each,Digikey,SG-210STF 12.0000ML5,OTS,https://www.digikey.com/en/products/detail/epson/SG-210STF-12-0000ML5/17069788?s=N4IgTCBcDaIMoHEC0YCMAGOAVAYgAlTADp1T0BZAGQFYQBdAXyA,0.6442,0.64
+,,,,,,,,,,Electronics subtotal,174.02
+,,,,,,,,,,Total,2419.79

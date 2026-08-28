@@ -1,0 +1,9 @@
+[submodule "application-software"]
+	path = application-software
+	url = https://github.com/robertpuccinelli/plfluidics.git
+[submodule "yocto-image"]
+	path = yocto-image
+	url = https://github.com/robertpuccinelli/plfluidic_yocto.git
+[submodule "solenoid-driver-pcb"]
+	path = solenoid-driver-pcb
+	url = https://github.com/robertpuccinelli/microfluidic-hardware.git
